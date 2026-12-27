@@ -1,0 +1,28 @@
+# Bí mật
+.env
+
+# Dữ liệu và chỉ mục (tải lại hoặc sinh lại được)
+data/raw/
+data/samples/
+data/corpus/
+data/index/
+
+# Cache lời gọi LLM và kết quả chạy
+.cache/
+reports/runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# Notebook
+.ipynb_checkpoints/
+
+PROGRESS.old.md
+*.zip

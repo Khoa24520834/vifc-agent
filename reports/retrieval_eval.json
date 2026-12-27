@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "split": "test",
+    "n": 500,
+    "passages": 10019,
+    "articles": 1041,
+    "dense_model": "BAAI/bge-m3"
+  },
+  "results": [
+    {
+      "mode": "bm25",
+      "all": {
+        "hit@1": 0.97,
+        "hit@3": 0.98,
+        "hit@5": 0.988,
+        "hit@10": 0.996,
+        "mrr@10": 0.9769,
+        "evidence_coverage@5": 0.9849,
+        "n": 500
+      },
+      "supported_refuted": {
+        "hit@1": 0.9674,
+        "hit@3": 0.9792,
+        "hit@5": 0.9881,
+        "hit@10": 0.997,
+        "mrr@10": 0.975,
+        "evidence_coverage@5": 0.9837,
+        "n": 337
+      },
+      "nei": {
+        "hit@1": 0.9755,
+        "hit@3": 0.9816,
+        "hit@5": 0.9877,
+        "hit@10": 0.9939,
+        "mrr@10": 0.9809,
+        "evidence_coverage@5": 0.9875,
+        "n": 163
+      },
+      "ms_per_query": 0.6,
+      "retriever_stats": {
+        "queries": 500,
+        "dense_used": 0,
+        "dense_missing_vector": 0
+      }
+    },
+    {
+      "mode": "dense",
+      "all": {
+        "hit@1": 0.916,
+        "hit@3": 0.962,
+        "hit@5": 0.972,
+        "hit@10": 0.988,
+        "mrr@10": 0.9419,
+        "evidence_coverage@5": 0.9771,
+        "n": 500
+      },
+      "supported_refuted": {
+        "hit@1": 0.9228,
+        "hit@3": 0.9644,
+        "hit@5": 0.9763,
+        "hit@10": 0.9941,
+        "mrr@10": 0.9474,
+        "evidence_coverage@5": 0.9746,
+        "n": 337
+      },
+      "nei": {
+        "hit@1": 0.9018,
+        "hit@3": 0.9571,
+        "hit@5": 0.9632,
+        "hit@10": 0.9755,
+        "mrr@10": 0.9305,
+        "evidence_coverage@5": 0.9821,
+        "n": 163
+      },
+      "ms_per_query": 1.15,
+      "retriever_stats": {
+        "queries": 500,
+        "dense_used": 500,
+        "dense_missing_vector": 0
+      }
+    },
+    {
+      "mode": "hybrid",
+      "all": {
+        "hit@1": 0.954,
+        "hit@3": 0.982,
+        "hit@5": 0.99,
+        "hit@10": 0.992,
+        "mrr@10": 0.9696,
+        "evidence_coverage@5": 0.986,
+        "n": 500
+      },
+      "supported_refuted": {
+        "hit@1": 0.9585,
+        "hit@3": 0.9881,
+        "hit@5": 0.9941,
+        "hit@10": 0.997,
+        "mrr@10": 0.9741,
+        "evidence_coverage@5": 0.9866,
+        "n": 337
+      },
+      "nei": {
+        "hit@1": 0.9448,
+        "hit@3": 0.9693,
+        "hit@5": 0.9816,
+        "hit@10": 0.9816,
+        "mrr@10": 0.9601,
+        "evidence_coverage@5": 0.9848,
+        "n": 163
+      },
+      "ms_per_query": 1.89,
+      "retriever_stats": {
+        "queries": 500,
+        "dense_used": 500,
+        "dense_missing_vector": 0
+      }
+    }
+  ]
+}

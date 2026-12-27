@@ -1,0 +1,90 @@
+{
+  "rows": {
+    "train": 5062,
+    "dev": 723,
+    "test": 1447
+  },
+  "labels": {
+    "train": {
+      "SUPPORTED": 1751,
+      "REFUTED": 1658,
+      "NEI": 1653
+    },
+    "dev": {
+      "SUPPORTED": 256,
+      "REFUTED": 244,
+      "NEI": 223
+    },
+    "test": {
+      "SUPPORTED": 508,
+      "REFUTED": 468,
+      "NEI": 471
+    }
+  },
+  "topics": {
+    "Giáo dục": 755,
+    "Thể thao": 572,
+    "Văn hóa": 549,
+    "Xã hội": 510,
+    "Thời sự": 491,
+    "Kinh tế": 487,
+    "Pháp luật": 484,
+    "Thế giới": 463,
+    "Quốc tế": 435,
+    "Sức khỏe": 378,
+    "Giải trí": 301,
+    "Chính trị": 270,
+    "Công nghệ": 224,
+    "Kinh doanh": 195,
+    "Giới trẻ": 147
+  },
+  "topics_unique": 35,
+  "topics_raw_unique": 53,
+  "length_words": {
+    "claim": {
+      "mean": 35.8,
+      "median": 34.0,
+      "p95": 62.0,
+      "max": 165
+    },
+    "evidence": {
+      "mean": 43.3,
+      "median": 39.0,
+      "p95": 84.0,
+      "max": 259
+    },
+    "context": {
+      "mean": 690.3,
+      "median": 608.0,
+      "p95": 1311.1,
+      "max": 3602
+    }
+  },
+  "empty_values": {
+    "claim": 0,
+    "evidence": 0,
+    "context": 0,
+    "url": 0
+  },
+  "empty_evidence_by_label": {
+    "SUPPORTED": 0,
+    "REFUTED": 0,
+    "NEI": 0
+  },
+  "unique_articles": 1041,
+  "claims_per_article": {
+    "mean": 6.95,
+    "max": 47
+  },
+  "evidence_in_context_rate": 0.594,
+  "evidence_token_coverage": {
+    "mean": 1.0,
+    "share_ge_0_9": 1.0
+  },
+  "urls_with_multiple_contexts": 0,
+  "leakage": {
+    "test_articles_also_in_train": 1433,
+    "test_claims_identical_in_train": 1,
+    "test_rows": 1447
+  }
+}
